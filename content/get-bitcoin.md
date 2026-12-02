@@ -31,6 +31,7 @@ Bittr|https://getbittr.com/|Buy|EU|Yes
 BullBitcoin|https://bullbitcoin.com/|Buy & Sell|Canada, EU, some LatAm|Yes
 CoinCorner|https://www.coincorner.com|Buy & Sell|UK & EU|Yes
 Coinfinity|https://coinfinity.co/en|Buy & Sell|EU|Yes
+AussieSats|https://aussiesats.com/|Buy|AUS|No
 FastBitcoins|https://fastbitcoins.com/|Buy & Sell|Canada & UK|Yes
 Maxfy|https://maxfy.app/|Buy|N/A|No
 Pocket Bitcoin|https://pocketbitcoin.com/|Buy|EU|Yes
