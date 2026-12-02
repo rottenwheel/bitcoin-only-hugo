@@ -48,6 +48,7 @@ Towards Liberty|http://towardsliberty.com/|Bitcoin mentorship
 {{< table headers="Title,Description" >}}
 3minutetobitcoin|https://3minutebitcoin.com/|3-minute Bitcoin explainers, from beginner to advanced, + a glossary
 10hoursofbitcoin|3https://10hoursofbitcoin.com/|Links to 10h of Bitcoin lessons
+21 Ideas|https://21ideas.org/en/|Free, open-source Bitcoin education in English and Russian
 Aprycot Media|https://aprycot.media/|German Bitcoin books, media library and podcasts
 BIPs|https://bips.xyz/|Explorer for BIPs. View, search and share easily BIPs
 BitAtlasDE|https://www.bitatlas.de/wissen/|Bitcoin-only education in German: explainers, self-custody guides and free calculators
