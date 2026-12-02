@@ -72,6 +72,7 @@ Estudio Bitcoin|https://estudiobitcoin.com/|Resources for Spanish Bitcoiners
 exonumia.africa|https://exonumia.africa|Freely available African language translations of literature that explains Bitcoin
 Get Coined|https://www.getcoined.io/|Concise introduction for precoiners
 Hungry Hodler|https://hungryhodler.com/|Informative Bitcoin evangelizing
+IoT Financial|https://iotfinancial.net/|Bitcoin treasury guides for small companies
 L2B Global|https://blog.l2b.global/|Blog from an OTC desk
 Learn Me A Bitcoin|http://learnmeabitcoin.com/|Bitcoin Explained
 LearnBitcoin.com|https://www.learnbitcoin.com/|Guided journey, long-form rabbit holes and a 470-term glossary
