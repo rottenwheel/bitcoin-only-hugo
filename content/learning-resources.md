@@ -59,6 +59,7 @@ Bitcoin Explained|https://www.bitcoin-explained.com/|Comprehensive intro with cu
 Bitcoin Q & A|https://bitcoiner.guide/qna/|Extensive questions & answers
 Bitcoin Rabbit Hole|http://bitcoinrabbithole.org/|Index of Bitcoin content
 Bitcoin Resources|https://bitcoin-resources.com/|Comprehensive Bitcoin book/article/podcast list
+Bitcoin Reviews|https://bitcoinerreviews.com/|Bitcoin wallet reviews, comparisons, and attack trackers
 Bitcoin Slides|https://www.bitcoin-studio.com/resources|Comprehensive slides
 Bitcoin Support|https://guides.bitcoinsupport.com/|Self-custody and privacy guides
 Bitcoin Translated|https://bitcoin-translated.ru/|Russian translations of articles & books
