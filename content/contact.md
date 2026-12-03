@@ -22,7 +22,7 @@ description: "Have any questions? Need some help? Contact me and I'll do my best
 <ul class="addresses">
 <li>Segwit Native address - <code>bc1qrj3nwtharc4tgusd3tqzc6ur7mgpld6faflg6r</code></li>
 <li>Paynym Payload - <code>PM8TJiM4E8SRQczydZUUXbxdW3RyUtq5BxvQsvGWCod4FTYvmm7na2xJrd4cim4CcBFukuigzKkhtEfCyF95QEENofJJebMegpYjJSACAo5W5vHYZDNu</code></li>
-<li>Paynym +organicdare97 - https://paynym.rs/+organicdare97</li>
+<li>Paynym +organicdare97 - <a href="https://paynym.rs/+organicdare97" target="_blank">https://paynym.rs/+organicdare97</a></li>
 </ul>
 
 </div>
