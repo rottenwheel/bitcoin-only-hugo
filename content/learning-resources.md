@@ -57,6 +57,7 @@ Bitcoind.me|https://bitcoind.me/|Persian resources - translated books, tutorials
 Bitcoin Designed|https://www.bitcoindesigned.com/|Striking Bitcoin infographics
 Bitcoin Design Guide|https://bitcoin.design/guide/|A bitcoin application design guide
 Bitcoin Explained|https://www.bitcoin-explained.com/|Comprehensive intro with curated links
+Bitcoin Logbook|https://bitcoinlogbook.com/|Bitcoin DCA guides, a public investment journal, and a free historical calculator.
 Bitcoin Q & A|https://bitcoiner.guide/qna/|Extensive questions & answers
 Bitcoin Rabbit Hole|http://bitcoinrabbithole.org/|Index of Bitcoin content
 Bitcoin Resources|https://bitcoin-resources.com/|Comprehensive Bitcoin book/article/podcast list
