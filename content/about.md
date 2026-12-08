@@ -7,7 +7,7 @@ description: "About Bitcoin Only"
 
 <h1 class="page-title">About</h1>
 
-<p class="about-me">Bitcoin only is an open source website created to showcase the highest quality Bitcoin resources. It is built and maintained by volunteers.</p>
+<p class="about-me">Bitcoin only is an open source website created to showcase the highest quality Bitcoin resources. It is <b>actively</b> maintained by <a href="https://www.rottenwheel.com/" target="_blank">rottenwheel</a>.</p>
 
 <div class="quote-wrapper">
 <div class="inner">
