@@ -20,9 +20,10 @@ description: "Have any questions? Need some help? Contact me and I'll do my best
 <p>While as many know this website is a <a href="https://github.com/rottenwheel/bitcoin-only-hugo/" target="_blank">fork</a> of the original BTC only site that unfortunately isn't actively maintained, I do all of the additions, removals, adjustments of the site, out of good will. Volunteering my time and effort. If you get value out of BTC only Hugo edition and wish to see it continue, you can send some sats to this address:</p>
 
 <ul class="addresses">
+<li>Lightning address - <code>creameagle2@primal.net</code></li>
 <li>Segwit Native address - <code>bc1qrj3nwtharc4tgusd3tqzc6ur7mgpld6faflg6r</code></li>
-<li>Paynym Payload - <code>PM8TJiM4E8SRQczydZUUXbxdW3RyUtq5BxvQsvGWCod4FTYvmm7na2xJrd4cim4CcBFukuigzKkhtEfCyF95QEENofJJebMegpYjJSACAo5W5vHYZDNu</code></li>
-<li>Paynym <code>+organicdare97</code> - <a href="https://paynym.rs/+organicdare97" target="_blank">https://paynym.rs/+organicdare97</a></li>
+<li>PayNym Payload - <code>PM8TJiM4E8SRQczydZUUXbxdW3RyUtq5BxvQsvGWCod4FTYvmm7na2xJrd4cim4CcBFukuigzKkhtEfCyF95QEENofJJebMegpYjJSACAo5W5vHYZDNu</code></li>
+<li>PayNym <code>+organicdare97</code> - <a href="https://paynym.rs/+organicdare97" target="_blank">https://paynym.rs/+organicdare97</a></li>
 </ul>
 
 </div>
